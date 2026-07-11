@@ -24,9 +24,9 @@
   flex-direction: column;
 }
 .product-card:hover{
-  transform:scale(1.01);
+  transform: scale(1.01);
+  transition: transform(0.3s);
 }
-
 .product-link {
   text-decoration: none;
   color: inherit;
