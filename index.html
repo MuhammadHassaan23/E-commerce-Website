@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wood Land</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/products.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="index.html" class="logo">The Wood Land</a>
+    <nav class="main-nav">
+      <a href="index.html">Shop</a>
+      <a href="cart.html" class="cart-link">
+        Cart <span id="cart-count">0</span>
+      </a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="toolbar">
+      <select id="category-filter">
+        <option value="all">All categories</option>
+      </select>
+      <select id="sort-select">
+        <option value="default">Sort by</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="name-asc">Name: A–Z</option>
+      </select>
+    </section>
+
+    <section id="product-grid" class="product-grid">
+  
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 The Wood Land</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>
